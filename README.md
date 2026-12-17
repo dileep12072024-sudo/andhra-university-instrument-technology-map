@@ -12,6 +12,8 @@ I’m [Dileep](https://github.com/dileep12072024-sudo), an Instrument Technology
 
 I published a 1.89 MB exterior with 31,296 triangles and 17 materials under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit **3D Model Repository** when reusing that edition. The public file shows the stepped wings, courtyard and entrance canopy. It is a separate, approximate model with no interiors. The licence applies to this exterior only.
 
+[OpenStreetMap changeset 193431775](https://www.openstreetmap.org/changeset/193431775) connects the exterior to the existing building using `3dmr=143`. I preserved the mapped outline and both original tags. To see the model directly, open the 3DMR viewer above.
+
 ## Locate the building
 
 Select the highlighted footprint to see the developer credit and tour address. Use **[Enter the 3D walkthrough](https://instrument-technology-au.pages.dev/)** to open the original interactive scene in your browser.
