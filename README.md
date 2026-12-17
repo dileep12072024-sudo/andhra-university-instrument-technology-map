@@ -6,6 +6,12 @@
 
 I’m [Dileep](https://github.com/dileep12072024-sudo), an Instrument Technology student at Andhra University in Visakhapatnam, India. I built this browser walkthrough to help new students recognise the approach to the department, find the entrance and explore the classrooms.
 
+## Public 3D exterior
+
+**[View model 143 on 3D Model Repository](https://3dmr.eu/model/143/1)** · [Contributor profile](https://3dmr.eu/user/24149189)
+
+I published a 1.89 MB exterior with 31,296 triangles and 17 materials under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit **3D Model Repository** when reusing that edition. The public file shows the stepped wings, courtyard and entrance canopy. It is a separate, approximate model with no interiors. The licence applies to this exterior only.
+
 ## Locate the building
 
 Select the highlighted footprint to see the developer credit and tour address. Use **[Enter the 3D walkthrough](https://instrument-technology-au.pages.dev/)** to open the original interactive scene in your browser.
