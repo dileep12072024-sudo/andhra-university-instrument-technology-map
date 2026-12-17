@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>Instrument Technology · Andhra University</name>
+  <Style id="department">
+    <LineStyle><color>ff505407</color><width>3</width></LineStyle>
+    <PolyStyle><color>926ba11b</color></PolyStyle>
+  </Style>
+  <Placemark>
+    <name>Instrument Technology, Andhra University</name>
+    <description><![CDATA[<h3>Explore the department in 3D</h3>
+    <p>Visakhapatnam, Andhra Pradesh, India</p>
+    <p><a href="https://instrument-technology-au.pages.dev/">Open the original 3D walkthrough</a></p>
+    <p>Developed by <a href="https://github.com/dileep12072024-sudo/andhra-university-instrument-technology-map">Dileep</a>. Independent student reconstruction. The model opens in your browser.</p>
+    <p><a href="https://dileep-campus-atlas.pages.dev/">Campus Atlas</a> · <a href="https://www.openstreetmap.org/way/509878600">Building outline</a></p>
+    <p>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL).</p>]]></description>
+    <LookAt><longitude>83.3237085</longitude><latitude>17.7289112</latitude><altitude>0</altitude><heading>0</heading><tilt>0</tilt><range>255</range><altitudeMode>clampToGround</altitudeMode></LookAt>
+    <styleUrl>#department</styleUrl>
+    <Polygon>
+      <tessellate>1</tessellate><altitudeMode>clampToGround</altitudeMode>
+      <outerBoundaryIs><LinearRing><coordinates>
+          83.3239517,17.7291374,0
+          83.3238524,17.7291001,0
+          83.3238851,17.7290211,0
+          83.3237155,17.7289574,0
+          83.3236980,17.7289998,0
+          83.3236440,17.7289796,0
+          83.3236599,17.7289411,0
+          83.3234708,17.7288702,0
+          83.3234375,17.7289507,0
+          83.3233603,17.7289217,0
+          83.3234781,17.7286369,0
+          83.3235540,17.7286654,0
+          83.3234992,17.7287979,0
+          83.3236529,17.7288556,0
+          83.3238287,17.7289215,0
+          83.3238247,17.7289313,0
+          83.3239083,17.7289627,0
+          83.3239702,17.7288128,0
+          83.3240704,17.7288504,0
+          83.3239517,17.7291374,0
+      </coordinates></LinearRing></outerBoundaryIs>
+    </Polygon>
+  </Placemark>
+</Document>
+</kml>

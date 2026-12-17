@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please credit Dileep for the interactive reconstruction and OpenStreetMap contributors for the geographic data."
+type: dataset
+title: "Instrument Technology at Andhra University, Visakhapatnam — Map and 3D walkthrough"
+authors:
+  - name: "Dileep"
+    website: "https://github.com/dileep12072024-sudo"
+url: "https://dileep-campus-atlas.pages.dev/"
+repository-code: "https://github.com/dileep12072024-sudo/andhra-university-instrument-technology-map"
+date-released: 2026-12-17

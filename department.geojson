@@ -1,0 +1,107 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Instrument Technology · Andhra University",
+        "3D walkthrough": "https://instrument-technology-au.pages.dev/",
+        "Developer": "Dileep",
+        "Interactive map": "https://dileep-campus-atlas.pages.dev/",
+        "Building": "https://www.openstreetmap.org/way/509878600",
+        "Map data": "© OpenStreetMap contributors (ODbL)",
+        "stroke": "#075450",
+        "stroke-width": 3,
+        "fill": "#1aa782",
+        "fill-opacity": 0.42
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              83.3239517,
+              17.7291374
+            ],
+            [
+              83.3238524,
+              17.7291001
+            ],
+            [
+              83.3238851,
+              17.7290211
+            ],
+            [
+              83.3237155,
+              17.7289574
+            ],
+            [
+              83.323698,
+              17.7289998
+            ],
+            [
+              83.323644,
+              17.7289796
+            ],
+            [
+              83.3236599,
+              17.7289411
+            ],
+            [
+              83.3234708,
+              17.7288702
+            ],
+            [
+              83.3234375,
+              17.7289507
+            ],
+            [
+              83.3233603,
+              17.7289217
+            ],
+            [
+              83.3234781,
+              17.7286369
+            ],
+            [
+              83.323554,
+              17.7286654
+            ],
+            [
+              83.3234992,
+              17.7287979
+            ],
+            [
+              83.3236529,
+              17.7288556
+            ],
+            [
+              83.3238287,
+              17.7289215
+            ],
+            [
+              83.3238247,
+              17.7289313
+            ],
+            [
+              83.3239083,
+              17.7289627
+            ],
+            [
+              83.3239702,
+              17.7288128
+            ],
+            [
+              83.3240704,
+              17.7288504
+            ],
+            [
+              83.3239517,
+              17.7291374
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
